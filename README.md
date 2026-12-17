@@ -77,7 +77,8 @@ So please, don't use this to protect your passwords, secrets, or anything you wo
 
 ## 🙌 Credits
 
-- **[fr13nd230](https://github.com/fr13nd230)** - Project credits and inspiration.
+- **[fr13nd230](https://github.com/fr13nd230)** - Implementation.
+- **[danieldeer](https://github.com/danieldeer)** - Inspiration.
 
 ## 📜 License
 
